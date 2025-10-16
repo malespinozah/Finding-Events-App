@@ -1,0 +1,115 @@
+.banner-background {
+    background-image: url('/resources/images/torontoview.jpg');
+    background-size: cover;
+    background-position: top;
+}
+
+.fe-banner-padding {
+    padding: 10rem 0;
+}
+
+.fe-banner-padding h1 {
+    font-size: 3.4rem;
+    letter-spacing: -3px;
+}
+
+.logo-font {
+    font-weight: bold !important;
+    letter-spacing: -1px;
+}
+
+.fe-banner-padding p {
+    width: 65%;
+    padding: 0.8rem 1rem;
+    background: #fff;
+    border-radius: 1rem;
+    margin: 0 auto;
+    margin-top: 2.5rem;
+}
+
+.banner-by-city {
+    height: 380px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: row;
+    justify-content:flex-start;
+    align-items:end;
+}
+
+.banner-by-city h1 {
+    display: block;
+    height: 40px;
+    font-size: 2.5rem;
+    font-style: italic;
+    text-shadow: 2px 2px 3px #bab8b8;
+    letter-spacing: -3px;
+    margin-left: 20px;
+    margin-bottom: 0;
+    padding: 1rem 2rem 3rem 2rem;
+    border-radius: 0.8rem 0.8rem 0 0;
+}
+
+.city-Toronto {
+    background-image: url('/resources/images/city-toronto.avif');
+}
+
+.city-Etobicoke {
+    background-image: url('/resources/images/city-Etobicoke.jpg');
+}
+
+.city-Scarborough {
+    background-image: url('/resources/images/city-scarborough.jpg');
+}
+
+.city-Vaughan {
+    background-image: url('/resources/images/city-vaughan.jpg');
+}
+
+.city-Markham {
+    background-image: url('/resources/images/city-Markham.jpg');
+}
+
+.city-Mississauga {
+    background-image: url('/resources/images/city-missi.webp');
+}
+
+.city-Richmond {
+    background-image: url('/resources/images/city-Richmond.jpg');
+}
+
+.city-Brampton {
+    background-image: url('/resources/images/city-Brampton.jpg');
+}
+
+.city-Pickering {
+    background-image: url('/resources/images/city-Pickering.jpg');
+}
+
+.city-Oakville {
+    background-image: url('/resources/images/city-toronto.avif');
+}
+
+.city-Ajax {
+    background-image: url('/resources/images/city-Ajax.jpg');
+}
+
+.city-Whitchurch-Stouffville {
+    background-image: url('/resources/images/city-Whitchurch.jpg');
+}
+
+.city-Bolton {
+    background-image: url('/resources/images/city-Bolton.jpg');
+}
+
+.city-Aurora {
+    background-image: url('/resources/images/city-Aurora.webp');
+}
+
+.city-Milton {
+    background-image: url('/resources/images/city-Milton.jpg');
+}
+
+.city-Georgetown {
+    background-image: url('/resources/images/city-Georgetown.webp');
+}
